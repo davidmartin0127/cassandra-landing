@@ -12,6 +12,7 @@
         .price { color: #00ff88; font-size: 1.5em; font-weight: bold; }
         .cta { background: #00ff88; color: #000; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; margin-top: 20px; }
         .contact { margin-top: 40px; padding: 20px; background: #1a1a1a; border-radius: 8px; }
+        button { background: #00ff88; color: #000; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; margin-top: 10px; }
     </style>
 </head>
 <body>
@@ -23,37 +24,49 @@
     <div class="service">
         <h3>📧 Email Automation</h3>
         <p>Auto-respond, sort, and manage your inbox automatically.</p>
-        <p class="price">Starting $99/month</p>
+        <p class="price">$99/month</p>
+        <button onclick="order('Email Automation', 99)">Order Now</button>
     </div>
     
     <div class="service">
         <h3>📊 Market Research</h3>
         <p>Monitor competitors, track prices, get intelligence reports.</p>
-        <p class="price">Starting $199/month</p>
+        <p class="price">$199/month</p>
+        <button onclick="order('Market Research', 199)">Order Now</button>
     </div>
     
     <div class="service">
         <h3>⚙️ DevOps & GitHub</h3>
         <p>Auto-deployments, CI/CD, repository management.</p>
-        <p class="price">Starting $149/month</p>
+        <p class="price">$149/month</p>
+        <button onclick="order('DevOps Automation', 149)">Order Now</button>
     </div>
     
     <div class="service">
         <h3>🕸️ Data Extraction</h3>
         <p>Web scraping, data organization, reports.</p>
-        <p class="price">Starting $249/month</p>
+        <p class="price">$249/month</p>
+        <button onclick="order('Data Extraction', 249)">Order Now</button>
     </div>
     
     <div class="service">
         <h3>💬 AI Support Bot</h3>
         <p>24/7 customer support automation.</p>
-        <p class="price">Starting $299/month</p>
+        <p class="price">$299/month</p>
+        <button onclick="order('AI Support Bot', 299)">Order Now</button>
     </div>
     
     <div class="contact">
         <h2>Get Started</h2>
-        <p>Message us on Telegram: @R0dgerd0gerBot</p>
-        <p>Or email: davidmartin10127@yahoo.com</p>
+        <p>Message us on Telegram: <strong>@R0dgerd0gerBot</strong></p>
+        <p>Or email: <strong>davidmartin10127@yahoo.com</strong></p>
     </div>
+    
+    <script>
+    function order(service, price) {
+        const msg = `Hi, I'm interested in ${service} ($${price}/month). How do I sign up?`;
+        window.location.href = 'https://t.me/R0dgerd0gerBot?text=' + encodeURIComponent(msg);
+    }
+    </script>
 </body>
 </html>
